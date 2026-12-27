@@ -1,0 +1,576 @@
+{
+  "A_baseline": [
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 3.171900016241125e-05,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8262:3717"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 2.3281000039787614e-05,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-821:-8659"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 2.0989999939047266e-05,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-4372:623"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 2.1321000076568453e-05,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8546:3329"
+    }
+  ],
+  "A_sham": [
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00013509699988389912,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8262:3717"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 2.474600000823557e-05,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-821:-8659"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 2.289999997628911e-05,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-4372:623"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 2.263800001855998e-05,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8546:3329"
+    }
+  ],
+  "B_prompt": [
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 3.495500004646601e-05,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8262:3717"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 2.47760001457209e-05,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-821:-8659"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 2.3168000097939512e-05,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-4372:623"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 2.2553000007974333e-05,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8546:3329"
+    }
+  ],
+  "C_uniform": [
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00014241999997466337,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8262:3717"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00012523600003078172,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-821:-8659"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.0001430590000381926,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-4372:623"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00012194100008855457,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8546:3329"
+    }
+  ],
+  "D_massed": [
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.0003706200000124227,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8262:3717"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.0002588620000096853,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-821:-8659"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00013056099987807102,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-4372:623"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00012849500012634962,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8546:3329"
+    }
+  ],
+  "D_targeted": [
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00020312299989200255,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8262:3717"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00013394500001595588,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-821:-8659"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00013114500006849994,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-4372:623"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00030534600000464707,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8546:3329"
+    }
+  ],
+  "Z_zero": [
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00018983499990099517,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8262:3717"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.00027448300011201354,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-821:-8659"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.0002117700000781042,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "diff:-4372:623"
+    },
+    {
+      "assay_scope": "arithmetic answer/paraphrase proxy; not distinct valid solution recovery",
+      "budget_calls": 2,
+      "capped_calls": 1,
+      "censored": false,
+      "first_verified": {
+        "calls": 1,
+        "seconds": 0.0003400139999030216,
+        "tokens": null
+      },
+      "initial_success": true,
+      "outcomes": [
+        true,
+        true
+      ],
+      "spent_calls": 2,
+      "spent_tokens": null,
+      "success": true,
+      "task_id": "product:-8546:3329"
+    }
+  ]
+}

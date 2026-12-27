@@ -1,0 +1,55 @@
+{
+  "mode": "independent",
+  "objective": "descriptive frozen Phase I sensitivity and reset exercise",
+  "primary_metric": "D_targeted vs C_uniform paired option accuracy and reset integrity",
+  "minimum_meaningful_effect": 0.05,
+  "failure_policy": "continue",
+  "max_total_forward_calls": 20000,
+  "max_total_seconds": 1200,
+  "jobs": [
+    {
+      "id": "seed1729-short",
+      "stage": "short",
+      "config": {
+        "seed": 1729,
+        "workload_blocks": 8,
+        "interval_blocks": 2,
+        "max_sessions": 4
+      },
+      "history": null
+    },
+    {
+      "id": "seed1729-intermediate",
+      "stage": "intermediate",
+      "config": {
+        "seed": 1729,
+        "workload_blocks": 24,
+        "interval_blocks": 6,
+        "max_sessions": 4
+      },
+      "history": null
+    },
+    {
+      "id": "seed1729-long",
+      "stage": "long",
+      "config": {
+        "seed": 1729,
+        "workload_blocks": 60,
+        "interval_blocks": 15,
+        "max_sessions": 4
+      },
+      "history": null
+    },
+    {
+      "id": "seed1729-extended",
+      "stage": "extended",
+      "config": {
+        "seed": 1729,
+        "workload_blocks": 120,
+        "interval_blocks": 30,
+        "max_sessions": 4
+      },
+      "history": null
+    }
+  ]
+}

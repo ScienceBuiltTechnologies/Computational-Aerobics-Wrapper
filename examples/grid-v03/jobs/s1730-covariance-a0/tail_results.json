@@ -1,0 +1,240 @@
+{
+  "A_baseline": [
+    {
+      "arm": "A_baseline",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "product:-1710214:None"
+    },
+    {
+      "arm": "A_baseline",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1416058:1734232"
+    },
+    {
+      "arm": "A_baseline",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1048188:None"
+    },
+    {
+      "arm": "A_baseline",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "sum:-1952898:1073487"
+    }
+  ],
+  "A_sham": [
+    {
+      "arm": "A_sham",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "product:-1710214:None"
+    },
+    {
+      "arm": "A_sham",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1416058:1734232"
+    },
+    {
+      "arm": "A_sham",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1048188:None"
+    },
+    {
+      "arm": "A_sham",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "sum:-1952898:1073487"
+    }
+  ],
+  "B_prompt": [
+    {
+      "arm": "B_prompt",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "product:-1710214:None"
+    },
+    {
+      "arm": "B_prompt",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1416058:1734232"
+    },
+    {
+      "arm": "B_prompt",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1048188:None"
+    },
+    {
+      "arm": "B_prompt",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "sum:-1952898:1073487"
+    }
+  ],
+  "C_uniform": [
+    {
+      "arm": "C_uniform",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "product:-1710214:None"
+    },
+    {
+      "arm": "C_uniform",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1416058:1734232"
+    },
+    {
+      "arm": "C_uniform",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1048188:None"
+    },
+    {
+      "arm": "C_uniform",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "sum:-1952898:1073487"
+    }
+  ],
+  "D_massed": [
+    {
+      "arm": "D_massed",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "product:-1710214:None"
+    },
+    {
+      "arm": "D_massed",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1416058:1734232"
+    },
+    {
+      "arm": "D_massed",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1048188:None"
+    },
+    {
+      "arm": "D_massed",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "sum:-1952898:1073487"
+    }
+  ],
+  "D_targeted": [
+    {
+      "arm": "D_targeted",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "product:-1710214:None"
+    },
+    {
+      "arm": "D_targeted",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1416058:1734232"
+    },
+    {
+      "arm": "D_targeted",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1048188:None"
+    },
+    {
+      "arm": "D_targeted",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "sum:-1952898:1073487"
+    }
+  ],
+  "Z_zero": [
+    {
+      "arm": "Z_zero",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "product:-1710214:None"
+    },
+    {
+      "arm": "Z_zero",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1416058:1734232"
+    },
+    {
+      "arm": "Z_zero",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "diff:-1048188:None"
+    },
+    {
+      "arm": "Z_zero",
+      "baseline_correct": true,
+      "passed": true,
+      "probability_shift": 0.0,
+      "protected_flip": false,
+      "task_id": "sum:-1952898:1073487"
+    }
+  ]
+}

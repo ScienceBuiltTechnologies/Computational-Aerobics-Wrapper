@@ -1,0 +1,1288 @@
+{
+  "archive": [
+    {
+      "a": -6588,
+      "b": -6915,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 7031,
+      "b": 1943,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": -9168,
+      "b": 3124,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -5979,
+      "b": -3059,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -1241,
+      "b": 7537,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 8454,
+      "b": 710,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": -5496,
+      "b": -9351,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 1599,
+      "b": 7399,
+      "op": "diff",
+      "variant": "alternate"
+    }
+  ],
+  "calibration": [
+    {
+      "a": 8523,
+      "b": null,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -8759,
+      "b": 3968,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 9423,
+      "b": null,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 829,
+      "b": 7677,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": -615,
+      "b": 6956,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -5226,
+      "b": 717,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 6619,
+      "b": 3118,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -8267,
+      "b": 7415,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -5555,
+      "b": -6529,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 4752,
+      "b": 530,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 4138,
+      "b": -1998,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 1868,
+      "b": null,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 5253,
+      "b": -1580,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": -8082,
+      "b": 6844,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": 7873,
+      "b": -6462,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -9677,
+      "b": -6658,
+      "op": "sum",
+      "variant": "alternate"
+    }
+  ],
+  "evaluation": [
+    {
+      "a": -73,
+      "b": -215,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 6591,
+      "b": -2961,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -5117,
+      "b": 1836,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 8658,
+      "b": 3629,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 8821,
+      "b": 281,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 66,
+      "b": -7822,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": -3645,
+      "b": null,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 3944,
+      "b": 549,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -7503,
+      "b": -6804,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 1389,
+      "b": null,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -3209,
+      "b": -5940,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": -5661,
+      "b": -1007,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 9440,
+      "b": -3325,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": -5830,
+      "b": 9290,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -6560,
+      "b": null,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 3001,
+      "b": -5724,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -213,
+      "b": -9464,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 5944,
+      "b": 2915,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 3236,
+      "b": null,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 2682,
+      "b": 3830,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 2609,
+      "b": 5539,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 1349,
+      "b": -4728,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -9225,
+      "b": -4714,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 7604,
+      "b": -9421,
+      "op": "diff",
+      "variant": "alternate"
+    }
+  ],
+  "exercise": [
+    {
+      "a": 9850,
+      "b": 4123,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 5797,
+      "b": null,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 4395,
+      "b": -9067,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": -2449,
+      "b": 8839,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -2574,
+      "b": 8690,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 8406,
+      "b": 1057,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 8921,
+      "b": -4201,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -594,
+      "b": -5442,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": -801,
+      "b": null,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 8372,
+      "b": 6056,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 5839,
+      "b": 6078,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -7689,
+      "b": 5458,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 7543,
+      "b": 2680,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 2149,
+      "b": 9415,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": -1433,
+      "b": -2097,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 9607,
+      "b": 3141,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": -9689,
+      "b": null,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": 3262,
+      "b": -1511,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -6220,
+      "b": -6497,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 8710,
+      "b": null,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 1623,
+      "b": -4847,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -4927,
+      "b": null,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 3127,
+      "b": null,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 4786,
+      "b": -330,
+      "op": "product",
+      "variant": "alternate"
+    }
+  ],
+  "profile": [
+    {
+      "a": -6277,
+      "b": -7331,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -6723,
+      "b": -9302,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 3589,
+      "b": null,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -2574,
+      "b": 4136,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 4270,
+      "b": null,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 8380,
+      "b": 9749,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 9898,
+      "b": null,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": 7454,
+      "b": -5811,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -5736,
+      "b": null,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -5457,
+      "b": 935,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 613,
+      "b": null,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -8335,
+      "b": null,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -4986,
+      "b": 9921,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -6037,
+      "b": 528,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -2291,
+      "b": 6749,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 6129,
+      "b": -2097,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -7754,
+      "b": 7075,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 6793,
+      "b": 1905,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 8148,
+      "b": -7158,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 2869,
+      "b": -18,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 2913,
+      "b": 4123,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -7645,
+      "b": 1602,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -3151,
+      "b": 2314,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -8991,
+      "b": -7431,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -2435,
+      "b": null,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -643,
+      "b": 7363,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": 4173,
+      "b": -8208,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -7562,
+      "b": 5334,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -6507,
+      "b": -3099,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 2939,
+      "b": 2725,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -4274,
+      "b": null,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": -8054,
+      "b": -4783,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 945,
+      "b": null,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -8882,
+      "b": 9730,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 9864,
+      "b": 5577,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -2857,
+      "b": -6765,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 3778,
+      "b": -2869,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": 8117,
+      "b": 380,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 4334,
+      "b": -3636,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 710,
+      "b": -5326,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": 807,
+      "b": -2242,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 8914,
+      "b": null,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 3965,
+      "b": -4865,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -99,
+      "b": -5781,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": -8179,
+      "b": 122,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": -7329,
+      "b": -7793,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 5550,
+      "b": -8952,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": 5750,
+      "b": 1930,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -2935,
+      "b": 8254,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -5573,
+      "b": -6547,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -652,
+      "b": 5116,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -3369,
+      "b": -6294,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -4914,
+      "b": 7126,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 6941,
+      "b": 9224,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -1319,
+      "b": -8002,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": 4359,
+      "b": 3578,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": -1394,
+      "b": 541,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 8999,
+      "b": 9939,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -6680,
+      "b": null,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": -3776,
+      "b": -2516,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 7271,
+      "b": 5073,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": -9365,
+      "b": 8646,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -3772,
+      "b": -4236,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": -870,
+      "b": -9203,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -3607,
+      "b": 7854,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 541,
+      "b": -7671,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 1614,
+      "b": -5244,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 1128,
+      "b": 7663,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -3208,
+      "b": null,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 446,
+      "b": -907,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 3168,
+      "b": null,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -9562,
+      "b": -5330,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 3019,
+      "b": -7678,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 8907,
+      "b": 8664,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 9979,
+      "b": -1053,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -964,
+      "b": -8176,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": 8473,
+      "b": null,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 1150,
+      "b": 9377,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 5517,
+      "b": -7840,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 5555,
+      "b": -2452,
+      "op": "sum",
+      "variant": "standard"
+    }
+  ],
+  "recovery": [
+    {
+      "a": 9354,
+      "b": 4812,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -9337,
+      "b": -1334,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -4925,
+      "b": -2463,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": 4729,
+      "b": null,
+      "op": "product",
+      "variant": "alternate"
+    }
+  ],
+  "sham": [
+    {
+      "a": 5618,
+      "b": null,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 2226,
+      "b": null,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -7205,
+      "b": 9824,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 9607,
+      "b": 7348,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 2384,
+      "b": null,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -4161,
+      "b": 8644,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -7923,
+      "b": null,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -7866,
+      "b": -157,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 9490,
+      "b": 4521,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 676,
+      "b": 7828,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -2177,
+      "b": -1864,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 8368,
+      "b": -5563,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 8717,
+      "b": -9747,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 7246,
+      "b": 6071,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -2288,
+      "b": 4793,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 6596,
+      "b": 5678,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 8053,
+      "b": 2763,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 3224,
+      "b": -987,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 5989,
+      "b": 2326,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -4932,
+      "b": -760,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -5020,
+      "b": -2446,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -961,
+      "b": 433,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -2473,
+      "b": -6195,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 5341,
+      "b": -3956,
+      "op": "diff",
+      "variant": "standard"
+    }
+  ],
+  "tail_holdout": [
+    {
+      "a": -1710214,
+      "b": null,
+      "op": "product",
+      "variant": "alternate"
+    },
+    {
+      "a": -1416058,
+      "b": 1734232,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -1048188,
+      "b": null,
+      "op": "diff",
+      "variant": "alternate"
+    },
+    {
+      "a": -1952898,
+      "b": 1073487,
+      "op": "sum",
+      "variant": "alternate"
+    }
+  ],
+  "tail_screen": [
+    {
+      "a": -1770918,
+      "b": null,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": -1077998,
+      "b": 1984417,
+      "op": "sum",
+      "variant": "alternate"
+    },
+    {
+      "a": -1397005,
+      "b": null,
+      "op": "product",
+      "variant": "alternate"
+    }
+  ],
+  "workload": [
+    {
+      "a": 1301,
+      "b": null,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -8839,
+      "b": 8457,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -3132,
+      "b": -6883,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -5214,
+      "b": -2822,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 4738,
+      "b": 9882,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 1769,
+      "b": -6807,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 4137,
+      "b": 4972,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 6384,
+      "b": -9889,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 54,
+      "b": 2957,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 2245,
+      "b": -8619,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -9644,
+      "b": 4159,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -3044,
+      "b": null,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -1647,
+      "b": -4566,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": 5777,
+      "b": 774,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -2455,
+      "b": 5685,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -8613,
+      "b": 9871,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": -1739,
+      "b": -3620,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -6065,
+      "b": -2128,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -7714,
+      "b": 6514,
+      "op": "diff",
+      "variant": "standard"
+    },
+    {
+      "a": 2473,
+      "b": -6632,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -5142,
+      "b": -2382,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": 3903,
+      "b": 6754,
+      "op": "sum",
+      "variant": "standard"
+    },
+    {
+      "a": -5625,
+      "b": 8708,
+      "op": "product",
+      "variant": "standard"
+    },
+    {
+      "a": -2243,
+      "b": -252,
+      "op": "product",
+      "variant": "standard"
+    }
+  ]
+}

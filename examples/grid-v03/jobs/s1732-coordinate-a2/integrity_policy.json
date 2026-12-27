@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic deterministic fixture; no tolerance",
+  "thresholds": {
+    "after": 0.0,
+    "before": 0.0,
+    "logits": 0.0
+  }
+}

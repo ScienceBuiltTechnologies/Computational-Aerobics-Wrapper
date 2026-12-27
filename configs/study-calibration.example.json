@@ -1,0 +1,91 @@
+{
+  "mode": "independent",
+  "objective": "descriptive frozen Phase I sensitivity and reset exercise",
+  "primary_metric": "D_targeted vs C_uniform paired option accuracy and reset integrity",
+  "minimum_meaningful_effect": 0.05,
+  "failure_policy": "continue",
+  "max_total_forward_calls": 40000,
+  "max_total_seconds": 2400,
+  "jobs": [
+    {
+      "id": "seed1729-coordinate-0",
+      "stage": "calibration",
+      "config": {
+        "basis": "coordinate",
+        "alpha": 0,
+        "seed": 1729
+      },
+      "history": null
+    },
+    {
+      "id": "seed1729-coordinate-1",
+      "stage": "calibration",
+      "config": {
+        "basis": "coordinate",
+        "alpha": 0.005,
+        "seed": 1729
+      },
+      "history": null
+    },
+    {
+      "id": "seed1729-coordinate-2",
+      "stage": "calibration",
+      "config": {
+        "basis": "coordinate",
+        "alpha": 0.01,
+        "seed": 1729
+      },
+      "history": null
+    },
+    {
+      "id": "seed1729-coordinate-3",
+      "stage": "calibration",
+      "config": {
+        "basis": "coordinate",
+        "alpha": 0.02,
+        "seed": 1729
+      },
+      "history": null
+    },
+    {
+      "id": "seed1729-covariance-0",
+      "stage": "calibration",
+      "config": {
+        "basis": "covariance",
+        "alpha": 0,
+        "seed": 1729
+      },
+      "history": null
+    },
+    {
+      "id": "seed1729-covariance-1",
+      "stage": "calibration",
+      "config": {
+        "basis": "covariance",
+        "alpha": 0.005,
+        "seed": 1729
+      },
+      "history": null
+    },
+    {
+      "id": "seed1729-covariance-2",
+      "stage": "calibration",
+      "config": {
+        "basis": "covariance",
+        "alpha": 0.01,
+        "seed": 1729
+      },
+      "history": null
+    },
+    {
+      "id": "seed1729-covariance-3",
+      "stage": "calibration",
+      "config": {
+        "basis": "covariance",
+        "alpha": 0.02,
+        "seed": 1729
+      },
+      "history": null
+    }
+  ]
+}

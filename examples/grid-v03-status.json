@@ -1,0 +1,2769 @@
+{
+  "plan_sha256": "6279c9399681c118ca07eacd213ce926715319c8198f590281f0c5393bd2bb3f",
+  "mode": "independent",
+  "claim_scope": "Phase I frozen reset snapshots only; no persistent cohort, mid-run resume, training, or causal restoration claim",
+  "jobs": [
+    {
+      "id": "s1729-coordinate-a0",
+      "stage": "calibration",
+      "seed": 1729,
+      "basis": "coordinate",
+      "alpha": 0,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.9150262709999879,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "8757f322b36f0be18a65ca681e7579d8405083e83bb0f3d0e6e12a110ca5d207"
+    },
+    {
+      "id": "s1729-coordinate-a1",
+      "stage": "calibration",
+      "seed": 1729,
+      "basis": "coordinate",
+      "alpha": 0.005,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8210138780000307,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "8757f322b36f0be18a65ca681e7579d8405083e83bb0f3d0e6e12a110ca5d207"
+    },
+    {
+      "id": "s1729-coordinate-a2",
+      "stage": "calibration",
+      "seed": 1729,
+      "basis": "coordinate",
+      "alpha": 0.01,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.9201814269999886,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "8757f322b36f0be18a65ca681e7579d8405083e83bb0f3d0e6e12a110ca5d207"
+    },
+    {
+      "id": "s1729-coordinate-a3",
+      "stage": "calibration",
+      "seed": 1729,
+      "basis": "coordinate",
+      "alpha": 0.02,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.7828507990000162,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "8757f322b36f0be18a65ca681e7579d8405083e83bb0f3d0e6e12a110ca5d207"
+    },
+    {
+      "id": "s1729-covariance-a0",
+      "stage": "calibration",
+      "seed": 1729,
+      "basis": "covariance",
+      "alpha": 0,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.9371417250001741,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "8757f322b36f0be18a65ca681e7579d8405083e83bb0f3d0e6e12a110ca5d207"
+    },
+    {
+      "id": "s1729-covariance-a1",
+      "stage": "calibration",
+      "seed": 1729,
+      "basis": "covariance",
+      "alpha": 0.005,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8628962349998801,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "8757f322b36f0be18a65ca681e7579d8405083e83bb0f3d0e6e12a110ca5d207"
+    },
+    {
+      "id": "s1729-covariance-a2",
+      "stage": "calibration",
+      "seed": 1729,
+      "basis": "covariance",
+      "alpha": 0.01,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8773792520000825,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "8757f322b36f0be18a65ca681e7579d8405083e83bb0f3d0e6e12a110ca5d207"
+    },
+    {
+      "id": "s1729-covariance-a3",
+      "stage": "calibration",
+      "seed": 1729,
+      "basis": "covariance",
+      "alpha": 0.02,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8596907769999689,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "effcf0fa2629a6aaef36635bbfb97181f51104955eb63b0288cfaba07e0778a7"
+    },
+    {
+      "id": "s1730-coordinate-a0",
+      "stage": "calibration",
+      "seed": 1730,
+      "basis": "coordinate",
+      "alpha": 0,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.7622990320001009,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "7a5740678839b199b62d5cc4a85fb332df7cef292a2cb1a4a8b8b87d28003dcd"
+    },
+    {
+      "id": "s1730-coordinate-a1",
+      "stage": "calibration",
+      "seed": 1730,
+      "basis": "coordinate",
+      "alpha": 0.005,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8506258150000576,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "7a5740678839b199b62d5cc4a85fb332df7cef292a2cb1a4a8b8b87d28003dcd"
+    },
+    {
+      "id": "s1730-coordinate-a2",
+      "stage": "calibration",
+      "seed": 1730,
+      "basis": "coordinate",
+      "alpha": 0.01,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.7626704379999865,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "7a5740678839b199b62d5cc4a85fb332df7cef292a2cb1a4a8b8b87d28003dcd"
+    },
+    {
+      "id": "s1730-coordinate-a3",
+      "stage": "calibration",
+      "seed": 1730,
+      "basis": "coordinate",
+      "alpha": 0.02,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8133063739999216,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "7a5740678839b199b62d5cc4a85fb332df7cef292a2cb1a4a8b8b87d28003dcd"
+    },
+    {
+      "id": "s1730-covariance-a0",
+      "stage": "calibration",
+      "seed": 1730,
+      "basis": "covariance",
+      "alpha": 0,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8275168970001232,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "7a5740678839b199b62d5cc4a85fb332df7cef292a2cb1a4a8b8b87d28003dcd"
+    },
+    {
+      "id": "s1730-covariance-a1",
+      "stage": "calibration",
+      "seed": 1730,
+      "basis": "covariance",
+      "alpha": 0.005,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.846914914999843,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "7a5740678839b199b62d5cc4a85fb332df7cef292a2cb1a4a8b8b87d28003dcd"
+    },
+    {
+      "id": "s1730-covariance-a2",
+      "stage": "calibration",
+      "seed": 1730,
+      "basis": "covariance",
+      "alpha": 0.01,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8557889260000593,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "7a5740678839b199b62d5cc4a85fb332df7cef292a2cb1a4a8b8b87d28003dcd"
+    },
+    {
+      "id": "s1730-covariance-a3",
+      "stage": "calibration",
+      "seed": 1730,
+      "basis": "covariance",
+      "alpha": 0.02,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8491966879998927,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "7a5740678839b199b62d5cc4a85fb332df7cef292a2cb1a4a8b8b87d28003dcd"
+    },
+    {
+      "id": "s1731-coordinate-a0",
+      "stage": "calibration",
+      "seed": 1731,
+      "basis": "coordinate",
+      "alpha": 0,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8082003470001382,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "6614d5532ad68ffca930d8ce551a93b7887729b3d260405d813abcbe411746e3"
+    },
+    {
+      "id": "s1731-coordinate-a1",
+      "stage": "calibration",
+      "seed": 1731,
+      "basis": "coordinate",
+      "alpha": 0.005,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.7995401559999209,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "6614d5532ad68ffca930d8ce551a93b7887729b3d260405d813abcbe411746e3"
+    },
+    {
+      "id": "s1731-coordinate-a2",
+      "stage": "calibration",
+      "seed": 1731,
+      "basis": "coordinate",
+      "alpha": 0.01,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8259011759998884,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "6614d5532ad68ffca930d8ce551a93b7887729b3d260405d813abcbe411746e3"
+    },
+    {
+      "id": "s1731-coordinate-a3",
+      "stage": "calibration",
+      "seed": 1731,
+      "basis": "coordinate",
+      "alpha": 0.02,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.7957131720002053,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "6614d5532ad68ffca930d8ce551a93b7887729b3d260405d813abcbe411746e3"
+    },
+    {
+      "id": "s1731-covariance-a0",
+      "stage": "calibration",
+      "seed": 1731,
+      "basis": "covariance",
+      "alpha": 0,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8720761450001646,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "6614d5532ad68ffca930d8ce551a93b7887729b3d260405d813abcbe411746e3"
+    },
+    {
+      "id": "s1731-covariance-a1",
+      "stage": "calibration",
+      "seed": 1731,
+      "basis": "covariance",
+      "alpha": 0.005,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8027126110000609,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "6614d5532ad68ffca930d8ce551a93b7887729b3d260405d813abcbe411746e3"
+    },
+    {
+      "id": "s1731-covariance-a2",
+      "stage": "calibration",
+      "seed": 1731,
+      "basis": "covariance",
+      "alpha": 0.01,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8249104460001035,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "6614d5532ad68ffca930d8ce551a93b7887729b3d260405d813abcbe411746e3"
+    },
+    {
+      "id": "s1731-covariance-a3",
+      "stage": "calibration",
+      "seed": 1731,
+      "basis": "covariance",
+      "alpha": 0.02,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.9274650129998463,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "900bf394cbdf9debbf356501a65aa9a804fc4995355c8db8b4f8bd783f0edb0e"
+    },
+    {
+      "id": "s1732-coordinate-a0",
+      "stage": "calibration",
+      "seed": 1732,
+      "basis": "coordinate",
+      "alpha": 0,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.832878558999937,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "23b7a9ca6467136dcaba5cd45648e8ac00f77166248a916c2bc0a44786a94be1"
+    },
+    {
+      "id": "s1732-coordinate-a1",
+      "stage": "calibration",
+      "seed": 1732,
+      "basis": "coordinate",
+      "alpha": 0.005,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.7986066339999525,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "23b7a9ca6467136dcaba5cd45648e8ac00f77166248a916c2bc0a44786a94be1"
+    },
+    {
+      "id": "s1732-coordinate-a2",
+      "stage": "calibration",
+      "seed": 1732,
+      "basis": "coordinate",
+      "alpha": 0.01,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8446034070000223,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.25,
+          "failures": 1,
+          "success_rate": 0.75
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.25,
+          "failures": 1,
+          "success_rate": 0.75
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "23b7a9ca6467136dcaba5cd45648e8ac00f77166248a916c2bc0a44786a94be1"
+    },
+    {
+      "id": "s1732-coordinate-a3",
+      "stage": "calibration",
+      "seed": 1732,
+      "basis": "coordinate",
+      "alpha": 0.02,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8053257690000919,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.25,
+          "failures": 1,
+          "success_rate": 0.75
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.25,
+          "failures": 1,
+          "success_rate": 0.75
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "23b7a9ca6467136dcaba5cd45648e8ac00f77166248a916c2bc0a44786a94be1"
+    },
+    {
+      "id": "s1732-covariance-a0",
+      "stage": "calibration",
+      "seed": 1732,
+      "basis": "covariance",
+      "alpha": 0,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8693487660000301,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "23b7a9ca6467136dcaba5cd45648e8ac00f77166248a916c2bc0a44786a94be1"
+    },
+    {
+      "id": "s1732-covariance-a1",
+      "stage": "calibration",
+      "seed": 1732,
+      "basis": "covariance",
+      "alpha": 0.005,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.9223759599999539,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "23b7a9ca6467136dcaba5cd45648e8ac00f77166248a916c2bc0a44786a94be1"
+    },
+    {
+      "id": "s1732-covariance-a2",
+      "stage": "calibration",
+      "seed": 1732,
+      "basis": "covariance",
+      "alpha": 0.01,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8797634210000069,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "23b7a9ca6467136dcaba5cd45648e8ac00f77166248a916c2bc0a44786a94be1"
+    },
+    {
+      "id": "s1732-covariance-a3",
+      "stage": "calibration",
+      "seed": 1732,
+      "basis": "covariance",
+      "alpha": 0.02,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.9103913280000597,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.25,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.25,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "23b7a9ca6467136dcaba5cd45648e8ac00f77166248a916c2bc0a44786a94be1"
+    },
+    {
+      "id": "s1733-coordinate-a0",
+      "stage": "calibration",
+      "seed": 1733,
+      "basis": "coordinate",
+      "alpha": 0,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.9104009840000344,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "36f18b613a1c7135fe627c14a3a60cbe068a5c75d515dee5f6d291160afde95b"
+    },
+    {
+      "id": "s1733-coordinate-a1",
+      "stage": "calibration",
+      "seed": 1733,
+      "basis": "coordinate",
+      "alpha": 0.005,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8455735659999846,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "36f18b613a1c7135fe627c14a3a60cbe068a5c75d515dee5f6d291160afde95b"
+    },
+    {
+      "id": "s1733-coordinate-a2",
+      "stage": "calibration",
+      "seed": 1733,
+      "basis": "coordinate",
+      "alpha": 0.01,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8847099859999616,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "36f18b613a1c7135fe627c14a3a60cbe068a5c75d515dee5f6d291160afde95b"
+    },
+    {
+      "id": "s1733-coordinate-a3",
+      "stage": "calibration",
+      "seed": 1733,
+      "basis": "coordinate",
+      "alpha": 0.02,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8921294449999095,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": -0.04166666666666663,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": -0.04166666666666663,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "36f18b613a1c7135fe627c14a3a60cbe068a5c75d515dee5f6d291160afde95b"
+    },
+    {
+      "id": "s1733-covariance-a0",
+      "stage": "calibration",
+      "seed": 1733,
+      "basis": "covariance",
+      "alpha": 0,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.9181668480000553,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "36f18b613a1c7135fe627c14a3a60cbe068a5c75d515dee5f6d291160afde95b"
+    },
+    {
+      "id": "s1733-covariance-a1",
+      "stage": "calibration",
+      "seed": 1733,
+      "basis": "covariance",
+      "alpha": 0.005,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8775231669999357,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "36f18b613a1c7135fe627c14a3a60cbe068a5c75d515dee5f6d291160afde95b"
+    },
+    {
+      "id": "s1733-covariance-a2",
+      "stage": "calibration",
+      "seed": 1733,
+      "basis": "covariance",
+      "alpha": 0.01,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8757673659999909,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "36f18b613a1c7135fe627c14a3a60cbe068a5c75d515dee5f6d291160afde95b"
+    },
+    {
+      "id": "s1733-covariance-a3",
+      "stage": "calibration",
+      "seed": 1733,
+      "basis": "covariance",
+      "alpha": 0.02,
+      "history": null,
+      "status": "COMPLETED",
+      "checkpoint": "40580d816fbda8fa5b77380165df4b0916f6be964323d3ce31ba826cc2ff3c93",
+      "forward_calls": 1386,
+      "elapsed_seconds": 0.8582347540000228,
+      "contrasts": {
+        "D_targeted minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus C_uniform": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "D_targeted minus D_massed": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        },
+        "Z_zero minus B_prompt": {
+          "accuracy_difference": 0.0,
+          "verified_changed_difference": 0
+        }
+      },
+      "recovery_proxy": {
+        "A_baseline": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "A_sham": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "B_prompt": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "C_uniform": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_massed": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "D_targeted": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        },
+        "Z_zero": {
+          "capped_mean_calls": 1.0,
+          "failures": 0,
+          "success_rate": 1.0
+        }
+      },
+      "reset_verified": true,
+      "archive_sha256": "36f18b613a1c7135fe627c14a3a60cbe068a5c75d515dee5f6d291160afde95b"
+    }
+  ],
+  "total_forward_calls": 55440,
+  "sum_job_elapsed_seconds": 34.12681847500039
+}

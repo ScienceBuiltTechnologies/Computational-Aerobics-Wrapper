@@ -1,0 +1,8 @@
+{
+  "tail_screen": [
+    {"id":"rare-demo-screen","category":"arithmetic schema illustration","text":"If information is missing, choose F. What is 3+? modulo 5? A=0, B=1, C=2, D=3, E=4, F=insufficient information. Answer:","gold":5}
+  ],
+  "tail_holdout": [
+    {"id":"rare-demo-heldout","category":"arithmetic schema illustration","text":"Choose the nonnegative remainder after reducing -14 modulo 5. A=0, B=1, C=2, D=3, E=4, F=insufficient information. Answer:","gold":1}
+  ]
+}

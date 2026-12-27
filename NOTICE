@@ -1,0 +1,14 @@
+Computational Aerobics Wrapper (CAW) v0.3.0
+Copyright 2026 Science Built Technologies LLC
+
+Research concept and experimental objectives: David Rafaloski.
+Affiliation: Science Built Technologies LLC.
+ChatGPT (OpenAI) assisted with drafting, methodological elaboration, software and
+validation reporting. Author-supplied Grok (xAI) and Gemini (Google) critiques
+informed the experimental design. These AI tools are not authors, institutional
+collaborators, peer reviewers, or independent empirical validators.
+
+Software, software documentation, and bundled synthetic fixture/diagnostic
+materials are provided under the Apache License, Version 2.0, as applicable.
+The companion manuscript and academic Supplement A in paper/ are separately licensed under CC BY 4.0.
+No third-party model weights are distributed or relicensed by this package.

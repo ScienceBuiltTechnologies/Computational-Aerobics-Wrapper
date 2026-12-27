@@ -1,0 +1,4 @@
+{
+  "scope": "includes setup, all forwards, profiling, observers, archive and report serialization; excludes this receipt and final checksum write",
+  "wall_to_report_seconds": 0.8628962349998801
+}

@@ -1,0 +1,21 @@
+{
+  "adapter": "toy",
+  "seed": 1729,
+  "profile_count": 80,
+  "calibration_count": 16,
+  "evaluation_count": 24,
+  "workload_blocks": 24,
+  "interval_blocks": 5,
+  "jitter": 0.2,
+  "max_sessions": 4,
+  "exercise_per_session": 6,
+  "alpha": 0.01,
+  "screening_pool": 24,
+  "screening_probes": 4,
+  "directions_per_trial": 3,
+  "targeted_fraction": 0.35,
+  "uniform_exploration_probability": 0.15,
+  "max_forward_calls": 5000,
+  "max_seconds": 300,
+  "capture_activations": false
+}

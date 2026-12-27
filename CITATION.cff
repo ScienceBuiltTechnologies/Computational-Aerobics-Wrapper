@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this research instrument, please cite the software and companion research proposal."
+title: "Computational Aerobics Wrapper"
+type: software
+version: 0.3.0
+license: Apache-2.0
+date-released: 2026-12-25
+authors:
+  - family-names: Rafaloski
+    given-names: David
+    affiliation: Science Built Technologies LLC
+abstract: "Standalone Phase I experimental instrument for bounded, reversible representational exercise, independent observation, and diagnostic comparisons. No model-efficacy claim."

@@ -1,0 +1,411 @@
+{
+  "mode": "independent",
+  "objective": "five independent seed blocks, two bases and four bounded caps; synthetic instrumentation only",
+  "primary_metric": "reset integrity, paired accuracy and finite tail checks",
+  "minimum_meaningful_effect": 0.05,
+  "failure_policy": "continue",
+  "max_total_forward_calls": 200000,
+  "max_total_seconds": 12000,
+  "jobs": [
+    {
+      "id": "s1729-coordinate-a0",
+      "stage": "calibration",
+      "config": {
+        "seed": 1729,
+        "basis": "coordinate",
+        "alpha": 0
+      },
+      "history": null
+    },
+    {
+      "id": "s1729-coordinate-a1",
+      "stage": "calibration",
+      "config": {
+        "seed": 1729,
+        "basis": "coordinate",
+        "alpha": 0.005
+      },
+      "history": null
+    },
+    {
+      "id": "s1729-coordinate-a2",
+      "stage": "calibration",
+      "config": {
+        "seed": 1729,
+        "basis": "coordinate",
+        "alpha": 0.01
+      },
+      "history": null
+    },
+    {
+      "id": "s1729-coordinate-a3",
+      "stage": "calibration",
+      "config": {
+        "seed": 1729,
+        "basis": "coordinate",
+        "alpha": 0.02
+      },
+      "history": null
+    },
+    {
+      "id": "s1729-covariance-a0",
+      "stage": "calibration",
+      "config": {
+        "seed": 1729,
+        "basis": "covariance",
+        "alpha": 0
+      },
+      "history": null
+    },
+    {
+      "id": "s1729-covariance-a1",
+      "stage": "calibration",
+      "config": {
+        "seed": 1729,
+        "basis": "covariance",
+        "alpha": 0.005
+      },
+      "history": null
+    },
+    {
+      "id": "s1729-covariance-a2",
+      "stage": "calibration",
+      "config": {
+        "seed": 1729,
+        "basis": "covariance",
+        "alpha": 0.01
+      },
+      "history": null
+    },
+    {
+      "id": "s1729-covariance-a3",
+      "stage": "calibration",
+      "config": {
+        "seed": 1729,
+        "basis": "covariance",
+        "alpha": 0.02
+      },
+      "history": null
+    },
+    {
+      "id": "s1730-coordinate-a0",
+      "stage": "calibration",
+      "config": {
+        "seed": 1730,
+        "basis": "coordinate",
+        "alpha": 0
+      },
+      "history": null
+    },
+    {
+      "id": "s1730-coordinate-a1",
+      "stage": "calibration",
+      "config": {
+        "seed": 1730,
+        "basis": "coordinate",
+        "alpha": 0.005
+      },
+      "history": null
+    },
+    {
+      "id": "s1730-coordinate-a2",
+      "stage": "calibration",
+      "config": {
+        "seed": 1730,
+        "basis": "coordinate",
+        "alpha": 0.01
+      },
+      "history": null
+    },
+    {
+      "id": "s1730-coordinate-a3",
+      "stage": "calibration",
+      "config": {
+        "seed": 1730,
+        "basis": "coordinate",
+        "alpha": 0.02
+      },
+      "history": null
+    },
+    {
+      "id": "s1730-covariance-a0",
+      "stage": "calibration",
+      "config": {
+        "seed": 1730,
+        "basis": "covariance",
+        "alpha": 0
+      },
+      "history": null
+    },
+    {
+      "id": "s1730-covariance-a1",
+      "stage": "calibration",
+      "config": {
+        "seed": 1730,
+        "basis": "covariance",
+        "alpha": 0.005
+      },
+      "history": null
+    },
+    {
+      "id": "s1730-covariance-a2",
+      "stage": "calibration",
+      "config": {
+        "seed": 1730,
+        "basis": "covariance",
+        "alpha": 0.01
+      },
+      "history": null
+    },
+    {
+      "id": "s1730-covariance-a3",
+      "stage": "calibration",
+      "config": {
+        "seed": 1730,
+        "basis": "covariance",
+        "alpha": 0.02
+      },
+      "history": null
+    },
+    {
+      "id": "s1731-coordinate-a0",
+      "stage": "calibration",
+      "config": {
+        "seed": 1731,
+        "basis": "coordinate",
+        "alpha": 0
+      },
+      "history": null
+    },
+    {
+      "id": "s1731-coordinate-a1",
+      "stage": "calibration",
+      "config": {
+        "seed": 1731,
+        "basis": "coordinate",
+        "alpha": 0.005
+      },
+      "history": null
+    },
+    {
+      "id": "s1731-coordinate-a2",
+      "stage": "calibration",
+      "config": {
+        "seed": 1731,
+        "basis": "coordinate",
+        "alpha": 0.01
+      },
+      "history": null
+    },
+    {
+      "id": "s1731-coordinate-a3",
+      "stage": "calibration",
+      "config": {
+        "seed": 1731,
+        "basis": "coordinate",
+        "alpha": 0.02
+      },
+      "history": null
+    },
+    {
+      "id": "s1731-covariance-a0",
+      "stage": "calibration",
+      "config": {
+        "seed": 1731,
+        "basis": "covariance",
+        "alpha": 0
+      },
+      "history": null
+    },
+    {
+      "id": "s1731-covariance-a1",
+      "stage": "calibration",
+      "config": {
+        "seed": 1731,
+        "basis": "covariance",
+        "alpha": 0.005
+      },
+      "history": null
+    },
+    {
+      "id": "s1731-covariance-a2",
+      "stage": "calibration",
+      "config": {
+        "seed": 1731,
+        "basis": "covariance",
+        "alpha": 0.01
+      },
+      "history": null
+    },
+    {
+      "id": "s1731-covariance-a3",
+      "stage": "calibration",
+      "config": {
+        "seed": 1731,
+        "basis": "covariance",
+        "alpha": 0.02
+      },
+      "history": null
+    },
+    {
+      "id": "s1732-coordinate-a0",
+      "stage": "calibration",
+      "config": {
+        "seed": 1732,
+        "basis": "coordinate",
+        "alpha": 0
+      },
+      "history": null
+    },
+    {
+      "id": "s1732-coordinate-a1",
+      "stage": "calibration",
+      "config": {
+        "seed": 1732,
+        "basis": "coordinate",
+        "alpha": 0.005
+      },
+      "history": null
+    },
+    {
+      "id": "s1732-coordinate-a2",
+      "stage": "calibration",
+      "config": {
+        "seed": 1732,
+        "basis": "coordinate",
+        "alpha": 0.01
+      },
+      "history": null
+    },
+    {
+      "id": "s1732-coordinate-a3",
+      "stage": "calibration",
+      "config": {
+        "seed": 1732,
+        "basis": "coordinate",
+        "alpha": 0.02
+      },
+      "history": null
+    },
+    {
+      "id": "s1732-covariance-a0",
+      "stage": "calibration",
+      "config": {
+        "seed": 1732,
+        "basis": "covariance",
+        "alpha": 0
+      },
+      "history": null
+    },
+    {
+      "id": "s1732-covariance-a1",
+      "stage": "calibration",
+      "config": {
+        "seed": 1732,
+        "basis": "covariance",
+        "alpha": 0.005
+      },
+      "history": null
+    },
+    {
+      "id": "s1732-covariance-a2",
+      "stage": "calibration",
+      "config": {
+        "seed": 1732,
+        "basis": "covariance",
+        "alpha": 0.01
+      },
+      "history": null
+    },
+    {
+      "id": "s1732-covariance-a3",
+      "stage": "calibration",
+      "config": {
+        "seed": 1732,
+        "basis": "covariance",
+        "alpha": 0.02
+      },
+      "history": null
+    },
+    {
+      "id": "s1733-coordinate-a0",
+      "stage": "calibration",
+      "config": {
+        "seed": 1733,
+        "basis": "coordinate",
+        "alpha": 0
+      },
+      "history": null
+    },
+    {
+      "id": "s1733-coordinate-a1",
+      "stage": "calibration",
+      "config": {
+        "seed": 1733,
+        "basis": "coordinate",
+        "alpha": 0.005
+      },
+      "history": null
+    },
+    {
+      "id": "s1733-coordinate-a2",
+      "stage": "calibration",
+      "config": {
+        "seed": 1733,
+        "basis": "coordinate",
+        "alpha": 0.01
+      },
+      "history": null
+    },
+    {
+      "id": "s1733-coordinate-a3",
+      "stage": "calibration",
+      "config": {
+        "seed": 1733,
+        "basis": "coordinate",
+        "alpha": 0.02
+      },
+      "history": null
+    },
+    {
+      "id": "s1733-covariance-a0",
+      "stage": "calibration",
+      "config": {
+        "seed": 1733,
+        "basis": "covariance",
+        "alpha": 0
+      },
+      "history": null
+    },
+    {
+      "id": "s1733-covariance-a1",
+      "stage": "calibration",
+      "config": {
+        "seed": 1733,
+        "basis": "covariance",
+        "alpha": 0.005
+      },
+      "history": null
+    },
+    {
+      "id": "s1733-covariance-a2",
+      "stage": "calibration",
+      "config": {
+        "seed": 1733,
+        "basis": "covariance",
+        "alpha": 0.01
+      },
+      "history": null
+    },
+    {
+      "id": "s1733-covariance-a3",
+      "stage": "calibration",
+      "config": {
+        "seed": 1733,
+        "basis": "covariance",
+        "alpha": 0.02
+      },
+      "history": null
+    }
+  ]
+}
