@@ -2,12 +2,23 @@
 
 David Rafaloski · Science Built Technologies LLC
 
-Software v0.3.0 (December 25, 2026) · Manuscript v0.3.5 (December 27, 2026)
+Software v0.3.0 (December 25, 2026) · Latest manuscript v0.3.6 (December 29, 2026) · Archived release manuscript v0.3.5
 
 Companion research instrument for *Computational Aerobics for Neural Models*, proposal [v0.3.5](paper/Computational_Aerobics_Research_Proposal_v0.3.5.md). **Phase I engineering release only.** This standalone Python package is intended for offline, bounded experimentation on copies of trusted checkpoints. It schedules reversible activation interventions, compares controls, independently scores constrained arithmetic, measures numerical trajectories and preserves complete or failed run records. It does not train or autonomously adapt a model, connect persistent state to model inference, or establish durable maintenance. A separate bounded JSON state-transaction API supports explicitly authorized selective commit in engineering tests; it is not a complete Phase II cohort.
 
 
 ## Research release
+
+### Published research and permanent identifiers
+
+- [Latest research manuscript v0.3.6](https://doi.org/10.5281/zenodo.25776548)
+- [All manuscript versions](https://doi.org/10.5281/zenodo.25738617)
+- [Original manuscript v0.3.5](https://doi.org/10.5281/zenodo.25738618)
+- [CAW v0.3.0 software archive](https://doi.org/10.5281/zenodo.25740947)
+- [Author ORCID](https://orcid.org/0009-0001-1968-8998)
+- [Science Built Technologies](https://sciencebuilt.tech)
+
+Manuscript v0.3.6 is an editorial revision. The software implementation, original research, experimental evidence and Supplement A remain unchanged.
 
 - [Research proposal v0.3.5 (PDF)](paper/Computational_Aerobics_Research_Proposal_v0.3.5.pdf) · [Markdown source](paper/Computational_Aerobics_Research_Proposal_v0.3.5.md)
 - [Engineering validation](VALIDATION.md) · [Protocol implementation crosswalk](PROTOCOL_CROSSWALK.md)
